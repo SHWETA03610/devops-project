@@ -5,3 +5,5 @@ cat > .gitignore << 'EOF'
 *.tfvars
 terraform.tfvars
 EOF
+git add .gitignore
+git commit -m "Add .gitignore to ignore .terraform and tfstate files" || true
